@@ -1,0 +1,6 @@
+sentencepiece
+optuna
+pandas
+matplotlib
+seaborn
+tqdm
