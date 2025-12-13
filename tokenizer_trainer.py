@@ -60,8 +60,11 @@ def train_tokenizer(model_type, vocab_size, char_coverage):
         f"--vocab_size={vocab_size} "
         f"--model_type={model_type} "
         f"--character_coverage={char_coverage} "
+        f"--train_extremely_large_corpus=true "
         f"--pad_id=0 --unk_id=1 --bos_id=2 --eos_id=3 "
         f"--unk_surface=<unk>"
+        f"--user_defined_symbols=[MASK] " # this is for BERT-style models
+        f"--control_symbols=[MASK] " # this is for BERT-style models
     )
 
     start_time = time.time()
